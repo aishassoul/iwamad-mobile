@@ -3,6 +3,8 @@ import { StatusBar } from 'expo-status-bar';
 import { StyleSheet, Text, View, Pressable } from 'react-native';
 import { Link, useRouter } from 'expo-router';
 
+const broken: number = 'text';
+
 export default function HomeScreen() {
   const [likes, setLikes] = useState(0);
   const router = useRouter();
